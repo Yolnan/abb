@@ -5,6 +5,8 @@
 
 [![support level: community](https://img.shields.io/badge/support%20level-community-lightgray.svg)](http://rosindustrial.org/news/2016/10/7/better-supporting-a-growing-ros-industrial-software-platform)
 
+> **Experimental:** this ROS 2 port is untested on real hardware and with RobotStudio.
+
 [ROS-Industrial][] ABB meta-package.
 
 The [abb_experimental][] repository may contain additional packages.
